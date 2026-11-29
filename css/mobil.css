@@ -1,0 +1,191 @@
+/* Tablet (900px) ve telefon (640px) düzenleri. Menünün telefon hâli menu.css içinde. */
+@media (max-width: 1080px) {
+  .people {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .people .person {
+    flex: 1 1 220px;
+    max-width: calc(33.333% - 14px);
+  }
+  .foot {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 900px) {
+  .hero .wrap,
+  .invite .wrap,
+  .calendar-sec .wrap,
+  .rules .wrap,
+  .faq .wrap,
+  .committees .head {
+    grid-template-columns: 1fr;
+  }
+  .seal {
+    width: min(62vw, 300px);
+    margin-top: 4px;
+  }
+  .invite .letter,
+  .calendar-sec .cal {
+    order: 2;
+  }
+  .hero h1 .mark {
+    font-size: clamp(84px, 24vw, 200px);
+  }
+  .folder {
+    grid-template-columns: 1fr;
+  }
+  .tabs {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 6px;
+    scrollbar-width: none;
+    padding-bottom: 0;
+  }
+  .tab {
+    grid-template-columns: auto;
+    min-width: max-content;
+    border-right: 1px solid rgba(138, 106, 42, 0.22);
+    border-bottom: 0;
+    border-radius: 6px 6px 0 0;
+    margin: 0 0 -1px;
+    padding: 10px 16px;
+  }
+  .tab:hover {
+    transform: translateY(-2px);
+  }
+  .tab .tn {
+    display: none;
+  }
+  .tab[aria-selected="true"] {
+    grid-template-columns: auto auto;
+  }
+  .tab[aria-selected="true"] .tn {
+    display: block;
+  }
+  .tab .rn {
+    font-size: 20px;
+  }
+  .panel::after {
+    display: none;
+  }
+  .panel {
+    border-radius: 0 0 6px 6px;
+  }
+  .sched-panel {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .day-head {
+    position: static;
+  }
+  .cal {
+    transform: none;
+  }
+}
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+  }
+  main > section {
+    min-height: auto;
+  }
+  .hero {
+    min-height: 100svh;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
+  .countdown .cd-label {
+    width: 100%;
+    margin-bottom: 14px;
+    max-width: none;
+  }
+  .countdown .cell {
+    flex: 1;
+    min-width: 0;
+    padding: 0 4px;
+  }
+  .countdown .cell:first-of-type {
+    border-left: 0;
+  }
+  .facts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .steps li {
+    grid-template-columns: 1fr auto;
+    gap: 4px 12px;
+  }
+  .steps li .tag {
+    grid-area: 1 / 2;
+  }
+  .steps li p {
+    grid-column: 1 / -1;
+  }
+  .sched {
+    padding-left: 34px;
+  }
+  .sched::before {
+    left: 0;
+  }
+  .sched .oturum::before,
+  .sched .seremoni::before {
+    left: -35px;
+  }
+  .sched li {
+    grid-template-columns: 104px 1fr;
+    gap: 10px;
+  }
+  /* üçlü afiş telefonda yana kaydırılır */
+  .triptych {
+    grid-template-columns: repeat(3, 72vw);
+    margin-inline: calc(-1 * var(--gutter));
+    padding-inline: var(--gutter);
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    box-shadow: none;
+  }
+  .post {
+    scroll-snap-align: center;
+  }
+  .days {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .day {
+    padding: 0 12px;
+    flex: 1;
+    justify-content: center;
+  }
+  .day small {
+    display: none;
+  }
+  .dress {
+    grid-template-columns: 1fr;
+  }
+  .people .person {
+    max-width: none;
+    flex-basis: calc(50% - 8px);
+  }
+  .foot {
+    grid-template-columns: 1fr;
+  }
+  .apply-bar {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .apply-bar::before {
+    display: none;
+  }
+  .apply-bar span {
+    font-size: clamp(40px, 14vw, 64px);
+  }
+  .apply-bar img {
+    margin: 14px auto;
+  }
+  .letter p {
+    font-size: 16.5px;
+  }
+}

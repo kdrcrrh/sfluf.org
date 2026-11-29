@@ -1,0 +1,47 @@
+# sfluf.org
+
+SFLUF'26, Sakarya Cevat Ayhan Fen Lisesi Ulusal Forumu'nun web sitesi.
+
+Düz HTML, CSS ve JavaScript. Kurulum veya derleme yok: dosyayı değiştirip `main` dalına gönderince site 1–2 dakika içinde güncellenir.
+
+## Dosyalar
+
+| Dosya               | İçinde ne var                                                      |
+| ------------------- | ------------------------------------------------------------------ |
+| `index.html`        | Sayfadaki bütün yazılar, yukarıdan aşağıya bölüm bölüm             |
+| `js/ayarlar.js`     | Başvuru formu bağlantısı, başvuru tarihleri, geri sayım tarihi     |
+| `css/temel.css`     | Renkler, yazı tipleri, butonlar                                    |
+| `css/menu.css`      | Üst menü ve telefon menüsü                                         |
+| `css/bolumler.css`  | Bölümlerin görünümü                                                |
+| `css/animasyon.css` | Bütün hareketler                                                   |
+| `css/mobil.css`     | Tablet ve telefon düzeni                                           |
+| `js/`               | Menü, geri sayım, takvim, sekmeler, program, başvuru, animasyonlar |
+| `gorseller/`        | Logolar ve afişler                                                 |
+| `takvim.ics`        | "Takvimime ekle" butonunun indirdiği dosya                         |
+| `CNAME`             | Alan adı (silinirse sfluf.org çalışmaz)                            |
+
+## Sık yapılan değişiklikler
+
+**Başvuru formunu eklemek:** `js/ayarlar.js` içindeki `basvuruFormu` satırına bağlantıyı yapıştır. Buton, başvuru tarihleri arasında kendiliğinden forma döner.
+
+**Programa satır eklemek:** `index.html` içinde `PROGRAM` bölümündeki günü bul, bir satırı kopyala:
+
+```html
+<li class="oturum"><time>19.30 – 20.15</time><span>1. Oturum</span></li>
+```
+
+`oturum` ve `seremoni` altın renkte, `ara` soluk görünür. Sınıf yazılmazsa normal satır olur.
+
+**Tarih değiştirmek:** Üç yere bak: `js/ayarlar.js`, `index.html` içindeki `TAKVİM` bölümü ve `takvim.ics`.
+
+**Soru eklemek:** `index.html` içindeki `SSS` bölümünde bir `<details>` bloğunu kopyala.
+
+**Renk değiştirmek:** `css/temel.css` dosyasının başındaki `:root` bölümü.
+
+## Bilgisayarda açmak
+
+`index.html` dosyasına çift tıklamak yeterli.
+
+## Yayın
+
+Site GitHub Pages'te durur (repo ayarlarında **Settings → Pages**). `sfluf.org` alan adının DNS kayıtları Cloudflare hesabındadır.

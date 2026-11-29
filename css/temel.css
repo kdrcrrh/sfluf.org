@@ -1,0 +1,235 @@
+/* SFLUF'26: renkler, yazı tipleri, butonlar.
+   Renk değiştirmek için aşağıdaki :root bölümüne bak. */
+
+:root {
+  --green-950: #13261f;
+  --green-900: #1b342a;
+  --green-800: #24443a;
+  --green-700: #2f5547;
+  --gold: #b8913e;
+  --gold-hi: #dcb768;
+  --gold-lo: #8a6a2a;
+  --ribbon: #eadcc2;
+  --paper: #f3ebdc;
+  --paper-2: #e9dec9;
+  --ink: #1c2621;
+  --ink-soft: #4a554f;
+  --blush: #e7c6ae;
+  --line-dark: rgba(220, 183, 104, 0.28);
+  --line-light: rgba(28, 38, 33, 0.16);
+
+  --f-display: "Anton", "Arial Narrow", Impact, sans-serif;
+  --f-caps: "Cinzel", "Times New Roman", serif;
+  --f-script: "Pinyon Script", "Snell Roundhand", cursive;
+  --f-body: "Newsreader", Georgia, "Times New Roman", serif;
+
+  --wrap: min(1240px, calc(100vw - 2 * var(--gutter)));
+  --gutter: clamp(16px, 4vw, 48px);
+  --nav-h: 68px;
+  --r: 4px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-h) + 8px);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--green-900);
+  color: var(--paper);
+  font-family: var(--f-body);
+  font-size: 18px;
+  line-height: 1.6;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+/* yanlardan gelen öğeler sayfayı genişletmesin */
+main {
+  overflow-x: clip;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+a {
+  color: inherit;
+}
+button {
+  font: inherit;
+  color: inherit;
+}
+:focus-visible {
+  outline: 2px solid var(--gold-hi);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.skip {
+  position: fixed;
+  left: 16px;
+  top: -60px;
+  z-index: 100;
+  background: var(--gold);
+  color: var(--green-950);
+  padding: 10px 16px;
+  font-family: var(--f-caps);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: var(--r);
+  transition: top 0.2s;
+}
+.skip:focus {
+  top: 12px;
+}
+
+.wrap {
+  width: var(--wrap);
+  margin-inline: auto;
+}
+
+/* ---------- Ortak tipografi ---------- */
+.eyebrow {
+  font-family: var(--f-caps);
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 13px;
+  color: var(--gold-hi);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 18px;
+}
+.eyebrow::before {
+  content: "";
+  width: 34px;
+  height: 1px;
+  background: currentColor;
+}
+.on-paper .eyebrow {
+  color: var(--gold-lo);
+}
+h2.title {
+  font-family: var(--f-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: clamp(44px, 6.4vw, 92px);
+  line-height: 1.08;
+  letter-spacing: 0.005em;
+  margin: 0 0 20px;
+  color: var(--gold-hi);
+}
+.on-paper h2.title {
+  color: var(--green-800);
+}
+h2.title .script {
+  display: block;
+  font-family: var(--f-script);
+  text-transform: none;
+  font-size: 0.62em;
+  line-height: 1;
+  color: var(--ribbon);
+  margin-top: 0.2em;
+  padding-left: 0.4em;
+}
+.on-paper h2.title .script {
+  color: var(--gold-lo);
+}
+.lede {
+  font-size: clamp(18px, 1.5vw, 21px);
+  max-width: 58ch;
+  color: inherit;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* ---------- Butonlar ---------- */
+.btn {
+  --bg: var(--gold);
+  --fg: var(--green-950);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 26px;
+  font-family: var(--f-caps);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--bg);
+  border-radius: var(--r);
+  cursor: pointer;
+  transition:
+    transform 0.18s var(--ease),
+    background 0.18s,
+    box-shadow 0.18s,
+    color 0.18s;
+}
+.btn svg {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.2s var(--ease);
+}
+.btn:hover {
+  transform: translateY(-2px);
+  background: var(--gold-hi);
+  border-color: var(--gold-hi);
+  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.55);
+}
+.btn:hover svg {
+  transform: translateX(3px);
+}
+.btn:active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: none;
+}
+.btn.ghost {
+  --bg: transparent;
+  --fg: var(--ribbon);
+  border-color: var(--line-dark);
+}
+.btn.ghost:hover {
+  background: rgba(220, 183, 104, 0.12);
+  border-color: var(--gold-hi);
+  color: var(--gold-hi);
+}
+.on-paper .btn.ghost {
+  --fg: var(--green-800);
+  border-color: var(--line-light);
+}
+.on-paper .btn.ghost:hover {
+  background: rgba(36, 68, 58, 0.06);
+  border-color: var(--green-800);
+  color: var(--green-800);
+}
+
+.link {
+  background: linear-gradient(currentColor, currentColor) 0 100%/0 1px no-repeat;
+  text-decoration: none;
+  transition: background-size 0.3s var(--ease);
+}
+.link:hover {
+  background-size: 100% 1px;
+}
