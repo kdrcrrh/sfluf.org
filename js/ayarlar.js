@@ -7,9 +7,9 @@ const AYARLAR = {
   basvuruAcilis: "2026-12-01",
   basvuruKapanis: "2026-12-10",
 
-  // Delege başvuru formu hazır olunca bağlantısını tırnakların arasına yapıştır.
-  // Boş kaldığı sürece Başvur butonu Instagram hesabına gider.
-  basvuruFormu: "",
+  // Delege başvuru formu. HEMEN BAŞVUR şeridi başvuru tarihleri arasında buraya gider.
+  // Boş kalırsa şerit tıklanmaz; alttaki buton her zaman Instagram hesabına gider.
+  basvuruFormu: "https://forms.gle/BXVkY5Ems8NNs3Qq6",
 };
 
 // Türkiye saatine göre bugün, "2026-12-01" biçiminde

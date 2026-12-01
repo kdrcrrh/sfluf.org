@@ -1,7 +1,7 @@
-// Başvur bölümü: metin ve buton, ayarlar.js'teki tarihlere göre değişir.
+// Başvur bölümü: metin ve HEMEN BAŞVUR şeridi, ayarlar.js'teki tarihlere göre değişir.
 (() => {
   const metin = document.getElementById("basvuruMetni");
-  const buton = document.getElementById("basvuruButonu");
+  const serit = document.getElementById("basvuruSeridi");
   const durum = document.getElementById("basvuruDurumu");
 
   if (BUGUN > AYARLAR.basvuruKapanis) {
@@ -12,12 +12,12 @@
 
   if (BUGUN < AYARLAR.basvuruAcilis) return; // sayfadaki hazır metin kalır
 
-  metin.textContent = AYARLAR.basvuruFormu
-    ? "Delege başvuruları açık. Formu bireysel olarak doldurman yeterli."
-    : "Delege başvuruları açık. Form bağlantısı @sfl.uf Instagram profilinde.";
+  metin.textContent = "Delege başvuruları açık. Başvurular ile ilgili tüm bilgiler Instagram'da.";
 
   if (AYARLAR.basvuruFormu) {
-    buton.href = AYARLAR.basvuruFormu;
-    buton.querySelector("span").textContent = "Başvuru formunu aç";
+    serit.href = AYARLAR.basvuruFormu;
+    serit.target = "_blank";
+    serit.rel = "noopener";
+    serit.setAttribute("aria-label", "Hemen başvur: başvuru formunu aç");
   }
 })();
