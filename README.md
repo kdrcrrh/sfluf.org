@@ -18,6 +18,7 @@ Düz HTML, CSS ve JavaScript. Kurulum veya derleme yok: dosyayı değiştirip `m
 | `js/`               | Menü, geri sayım, takvim, sekmeler, program, başvuru, animasyonlar |
 | `gorseller/`        | Logolar ve afişler                                                 |
 | `takvim.ics`        | "Takvimime ekle" butonunun indirdiği dosya                         |
+| `sitemap.xml`       | Google'ın okuduğu site haritası                                   |
 | `CNAME`             | Alan adı (silinirse sfluf.org çalışmaz)                            |
 
 ## Sık yapılan değişiklikler
@@ -32,7 +33,7 @@ Düz HTML, CSS ve JavaScript. Kurulum veya derleme yok: dosyayı değiştirip `m
 
 `oturum` ve `seremoni` altın renkte, `ara` soluk görünür. Sınıf yazılmazsa normal satır olur.
 
-**Tarih değiştirmek:** Üç yere bak: `js/ayarlar.js`, `index.html` içindeki `TAKVİM` bölümü ve `takvim.ics`.
+**Tarih değiştirmek:** Dört yere bak: `js/ayarlar.js`, `index.html` içindeki `TAKVİM` bölümü, `index.html` başındaki etkinlik verisi (`ld+json`) ve `takvim.ics`.
 
 **Soru eklemek:** `index.html` içindeki `SSS` bölümünde bir `<details>` bloğunu kopyala.
 
