@@ -46,3 +46,5 @@ Düz HTML, CSS ve JavaScript. Kurulum veya derleme yok: dosyayı değiştirip `m
 ## Yayın
 
 Site GitHub Pages'te durur (repo ayarlarında **Settings → Pages**). `sfluf.org` alan adının DNS kayıtları Cloudflare hesabındadır.
+
+**Instagram'dan son haberler:** `index.html` içindeki `post-grid` bloğu, @sfl.uf'un en son paylaşım gününün tüm gönderilerini (en yeniden eskiye) gösterir. Güncellerken bloğu baştan yaz; görseller `gorseller/instagram/<gönderi kodu>.webp` (720 px genişlik), her kart gönderinin kendi Instagram bağlantısını açar.

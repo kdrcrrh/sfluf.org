@@ -921,6 +921,16 @@ main > section {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   box-shadow: 0 40px 70px -40px rgba(0, 0, 0, 0.8);
 }
+/* Son paylaşım gününün gönderileri: bilgisayarda dörtlü, telefonda ikili ızgara */
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 1.4vw, 18px);
+}
+.post-grid .post {
+  aspect-ratio: 4 / 5;
+  box-shadow: 0 30px 50px -30px rgba(0, 0, 0, 0.8);
+}
 .post {
   display: block;
   position: relative;

@@ -59,10 +59,10 @@
 }
 
 /* Üçlü afişin parçaları yanlardan gelip birleşir */
-.js .post[data-belir]:first-child {
+.js .triptych .post[data-belir]:first-child {
   translate: -60px 0;
 }
-.js .post[data-belir]:last-child {
+.js .triptych .post[data-belir]:last-child {
   translate: 60px 0;
 }
 .js .post[data-belir].gorundu {
