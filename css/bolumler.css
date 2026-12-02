@@ -1287,3 +1287,17 @@ footer {
   font-size: 14px;
   opacity: 0.7;
 }
+.apply .hero-actions[hidden] {
+  display: none;
+}
+#basvuruMetni .link {
+  color: var(--gold-hi);
+  white-space: nowrap;
+  background-size: 100% 1px;
+}
+@media (max-width: 640px) {
+  #basvuruFormlari .btn {
+    padding: 0 16px;
+    letter-spacing: 0.1em;
+  }
+}

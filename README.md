@@ -23,7 +23,7 @@ Düz HTML, CSS ve JavaScript. Kurulum veya derleme yok: dosyayı değiştirip `m
 
 ## Sık yapılan değişiklikler
 
-**Başvuru formunu eklemek:** `js/ayarlar.js` içindeki `basvuruFormu` satırına bağlantıyı yapıştır. HEMEN BAŞVUR şeridi, başvuru tarihleri arasında forma gider; alttaki buton Instagram'da kalır.
+**Başvuru formunu eklemek:** `js/ayarlar.js` içindeki `basvuruFormu` satırına bağlantıyı yapıştır. HEMEN BAŞVUR şeridi, başvuru tarihleri arasında delege formuna gider. Altındaki Delege ve Delegasyon butonlarının bağlantıları `index.html` Başvur bölümünde; başvurular kapanınca butonlar kendiliğinden gizlenir.
 
 **Programa satır eklemek:** `index.html` içinde `PROGRAM` bölümündeki günü bul, bir satırı kopyala:
 

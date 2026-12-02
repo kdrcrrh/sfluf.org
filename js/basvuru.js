@@ -1,4 +1,4 @@
-// Başvur bölümü: metin ve HEMEN BAŞVUR şeridi, ayarlar.js'teki tarihlere göre değişir.
+// Başvur bölümü: metin, formlar ve HEMEN BAŞVUR şeridi, ayarlar.js'teki tarihlere göre değişir.
 (() => {
   const metin = document.getElementById("basvuruMetni");
   const serit = document.getElementById("basvuruSeridi");
@@ -6,13 +6,12 @@
 
   if (BUGUN > AYARLAR.basvuruKapanis) {
     metin.textContent = "Delege başvuruları sona erdi. Kabul mektupları e-postayla gönderilir.";
+    document.getElementById("basvuruFormlari").hidden = true;
     durum.textContent = "Başvurular kapandı";
     return;
   }
 
-  if (BUGUN < AYARLAR.basvuruAcilis) return; // sayfadaki hazır metin kalır
-
-  metin.textContent = "Delege başvuruları açık. Başvurular ile ilgili tüm bilgiler Instagram'da.";
+  if (BUGUN < AYARLAR.basvuruAcilis) return;
 
   if (AYARLAR.basvuruFormu) {
     serit.href = AYARLAR.basvuruFormu;

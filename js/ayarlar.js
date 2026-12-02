@@ -8,7 +8,7 @@ const AYARLAR = {
   basvuruKapanis: "2026-12-10",
 
   // Delege başvuru formu. HEMEN BAŞVUR şeridi başvuru tarihleri arasında buraya gider.
-  // Boş kalırsa şerit tıklanmaz; alttaki buton her zaman Instagram hesabına gider.
+  // Altındaki iki form butonunun bağlantıları index.html'deki Başvur bölümündedir.
   basvuruFormu: "https://forms.gle/BXVkY5Ems8NNs3Qq6",
 };
 
