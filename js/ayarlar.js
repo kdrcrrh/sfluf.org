@@ -7,9 +7,7 @@ const AYARLAR = {
   basvuruAcilis: "2026-12-01",
   basvuruKapanis: "2026-12-10",
 
-  // Delege başvuru formu. HEMEN BAŞVUR şeridi başvuru tarihleri arasında buraya gider.
-  // Altındaki iki form butonunun bağlantıları index.html'deki Başvur bölümündedir.
-  basvuruFormu: "https://forms.gle/BXVkY5Ems8NNs3Qq6",
+  // Başvurular 10 Aralık 2026'da kapandı; form bağlantıları siteden kaldırıldı.
 };
 
 // Türkiye saatine göre bugün, "2026-12-01" biçiminde
